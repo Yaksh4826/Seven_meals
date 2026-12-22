@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --brand: #e10600;
+  --brand-dark: #c10500;
+  --ink: #1c1917;
+  --muted: #6b7280;
+  --line: #ece7e4;
+  --blush: #fdecee;
+}
+
+body {
+  background: #fff;
+  color: var(--ink);
+}
+
+button:not(:disabled),
+a,
+select,
+summary {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  background: #ffd6d6;
+}
